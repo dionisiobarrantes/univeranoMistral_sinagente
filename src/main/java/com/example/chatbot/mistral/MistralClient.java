@@ -18,15 +18,13 @@ import java.util.UUID;
 import java.util.concurrent.ConcurrentHashMap;
 
 /**
- * Cliente de la API REST de sesiones de Mistral (agente con despliegue gestionado).
- * Cada conversación de la app es una sesión durable en Mistral: el primer mensaje
- * abre la sesión y los siguientes abren turnos en ella, así el agente recuerda el hilo.
+ * Modo agente: cliente de la API REST de sesiones del agente desplegado en Mistral
+ * Cloud. Cada conversación de la app es una sesión durable: el primer mensaje abre la
+ * sesión y los siguientes abren turnos en ella, así el agente recuerda el hilo.
  * Rutas (bajo {baseUrl}/v2/agents): POST /sessions, POST /sessions/{id}/turn/start
  * y GET /sessions/{id}/events/history.
  */
-public class MistralClient {
-
-    public record ChatResult(String conversationId, String reply) {}
+public class MistralClient implements ChatBackend {
 
     private record Conversation(String sessionId, String cursor) {}
 
@@ -46,11 +44,18 @@ public class MistralClient {
         return config.agentName();
     }
 
+    @Override
+    public String description() {
+        return "agente " + config.agentName() + " · sesiones durables";
+    }
+
+    @Override
     public boolean hasApiKey() {
         return config.hasApiKey();
     }
 
-    public ChatResult chat(String conversationId, String message) {
+    @Override
+    public ChatBackend.ChatResult chat(String conversationId, String message) {
         if (!config.hasApiKey()) {
             throw new MistralException("Falta la variable de entorno MISTRAL_API_KEY");
         }
@@ -82,7 +87,7 @@ public class MistralClient {
             }
         }
         String reply = awaitAnswer(conversationId, conversation, turnId);
-        return new ChatResult(conversationId, reply);
+        return new ChatBackend.ChatResult(conversationId, reply);
     }
 
     private String awaitAnswer(String conversationId, Conversation conversation, String turnId) {
