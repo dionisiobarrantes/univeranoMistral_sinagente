@@ -35,6 +35,7 @@ La pregunta usada fue «¿Cuáles son los precios para ir solo el fin de semana?
 | `small` + CSV normalizado | Las filas citadas fueron correctas, pero se omitieron grupos o vigencias. Los prompts de aclaración tampoco fueron fiables: no evitó precios parciales iniciales y un seguimiento devolvió 11 € en lugar de 9 €; esos prompts se retiraron. |
 | `large` + CSV normalizado | Las tres respuestas iniciales dieron tarifas de adultos correctas en ambas vigencias, pero omitieron las infantiles. Dos seguimientos fueron exactos; otro incluyó el precio correcto y opciones no pedidas. |
 | `large` + CSV normalizado + aclaración proactiva | En dos diálogos, las preguntas ambiguas solicitaron edad, alojamiento y vigencia sin mostrar precios. Los seguimientos devolvieron 102 € y 9 € exactos. El tercer escenario no se ejecutó para no exceder el límite de llamadas. |
+| `large` + tono revisado | Adulto/tienda/antes: una oración natural con las tarifas de 75 €, 36 € y 101 €, sin campos repetidos ni cierre redundante, en 9,6 s con la redacción final. Adulto/litera/normal/después: 102 € en 6,4 s con la versión anterior del prompt. |
 
 Sin proactividad, las preguntas iniciales con `large` tardaron entre 13,7 y 24,9 s y los seguimientos entre 3,5 y 13,6 s. Con aclaración proactiva, las dos preguntas iniciales tardaron 8,3–9,1 s y los seguimientos 5,1–7,4 s. El enrutado reserva `large` para tarifas y mantiene `small` para el chat general. La proactividad mejoró la pertinencia en los dos diálogos validados, pero la muestra es limitada y **no garantiza todas las preguntas**.
 
@@ -46,4 +47,4 @@ java -cp target/classes:target/test-classes com.example.chatbot.mistral.DirectRa
 mvn package
 ```
 
-La prueba con mock supera 15 comprobaciones del clasificador, la selección de modelo, la reutilización de los historiales general y de precios y el aislamiento del prompt proactivo. `mvn package` genera correctamente el WAR.
+La prueba con mock supera 17 comprobaciones del clasificador, la selección de modelo, la reutilización de los historiales general y de precios y el aislamiento de los prompts proactivo y de tono. `mvn package` genera correctamente el WAR.

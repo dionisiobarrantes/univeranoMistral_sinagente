@@ -68,6 +68,8 @@ public class DirectRagClientTest {
             check(models.equals(List.of("small", "large")), "modelos de apertura: " + models);
             check(!instructions.get(0).contains("PROACTIVIDAD"), "prompt general sin proactividad de precios");
             check(instructions.get(1).contains("PROACTIVIDAD"), "prompt de precios proactivo");
+            check(!instructions.get(0).contains("TONO:"), "prompt general sin instrucción de tono de precios");
+            check(instructions.get(1).contains("TONO:"), "prompt de precios con tono cercano");
             check(paths.get(2).equals("/v1/conversations/conv-large"), "historial de precios: " + paths);
             check(paths.get(3).equals("/v1/conversations/conv-small"), "historial general: " + paths);
         } finally {

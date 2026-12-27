@@ -17,7 +17,8 @@ carpeta `agent/`, y sigue disponible para probar desde Vibe.
 
 Las consultas de precios y tarifas usan `MISTRAL_PRICE_MODEL` y mantienen un historial
 separado para que los seguimientos conserven el contexto. Si faltan criterios, el chatbot
-puede pedir una aclaración antes de dar precios. El resto de preguntas usa `MISTRAL_MODEL`.
+puede pedir una aclaración antes de dar precios, y responde con frases completas en un tono
+cercano pero profesional. El resto de preguntas usa `MISTRAL_MODEL`.
 
 ## Latencia medida (preguntas reales sobre mIADocs)
 
@@ -102,7 +103,7 @@ gasto propio para este chatbot (Admin › Billing › Limits).
 
 - `mvn clean package` genera el WAR con la interfaz en la raíz y sin `Main`/`ChatServer`.
 - `mvn clean test-compile` y `java -cp target/classes:target/test-classes com.example.chatbot.mistral.DirectRagClientTest`
-  superan 15 comprobaciones del enrutado, los historiales y el aislamiento del prompt proactivo.
+  superan 17 comprobaciones del enrutado, los historiales y el aislamiento de los prompts de precios.
 - La [evaluación de tarifas](docs/precios/README.md) documenta los datos normalizados,
   las pruebas reales con `small`/`large`, sus latencias y las omisiones que todavía quedan.
 - Modo directo probado en local contra un mock de la API: catálogo descargado al

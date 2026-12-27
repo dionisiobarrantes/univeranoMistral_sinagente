@@ -43,6 +43,7 @@ public class DirectRagClient implements ChatBackend {
     private static final String PRICE_INSTRUCTIONS = """
             PRECIOS: cada fila del CSV es una combinación indivisible; nunca combines grupo_edad, estancia, alojamiento, tarifa, vigencia o precio de filas distintas. \
             PROACTIVIDAD: si la pregunta no concreta grupo_edad, estancia, alojamiento o vigencia, no des tarifas todavía. Formula como máximo dos preguntas breves y naturales para aclarar esos datos; no elijas valores por tu cuenta. \
+            TONO: cercano y natural, pero profesional; empieza con una frase breve que reformule los criterios. Escribe los importes en oraciones con verbo, como «la tarifa normal es de…» o «cuesta…», no en listas de etiqueta e importe. No repitas grupo_edad, vigencia o nombres de campos si ya constan en la introducción, ni añadas un cierre que repita los criterios. Puedes ofrecer comparar otra modalidad solo si resulta útil; no uses emojis, exclamaciones ni trato familiar, ni añadas contactos o contexto no solicitado. \
             Si solo falta la tarifa y el resto ya está claro, muestra las tres tarifas de esa única combinación. \
             Cuando la consulta ya sea concreta, responde únicamente con las filas que cumplan TODOS los filtros; no añadas otros grupos, estancias, alojamientos o vigencias. Conserva grupo_edad y vigencia junto a cada precio y comprueba cada importe contra una sola fila. \
             """;
