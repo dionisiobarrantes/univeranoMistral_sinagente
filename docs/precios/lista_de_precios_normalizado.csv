@@ -1,0 +1,85 @@
+id_precio,grupo_edad,estancia,alojamiento,tarifa,vigencia,precio,descripcion_original
+222,0-5 años,,,Normal,Antes del 1 de julio,0,"Niños,  niñas y niñes entre 0 y 5"
+221,0-5 años,,,Estudiante / Parado/a,Antes del 1 de julio,0,"Niños,  niñas y niñes entre 0 y 5"
+223,0-5 años,,,Apoyo,Antes del 1 de julio,0,"Niños,  niñas y niñes entre 0 y 5"
+167,5-12 años,Día suelto,Litera,Normal,Antes del 1 de julio,13,"Dia suelto niños, niñas y niñes  de 5 a 12 años en litera"
+166,5-12 años,Día suelto,Litera,Estudiante / Parado/a,Antes del 1 de julio,7,"Dia suelto niños, niñas y niñes  de 5 a 12 años en litera"
+168,5-12 años,Día suelto,Litera,Apoyo,Antes del 1 de julio,15,"Dia suelto niños, niñas y niñes  de 5 a 12 años en litera"
+173,5-12 años,Día suelto,Tienda,Normal,Antes del 1 de julio,10,"Dia suelto niños, niñas y niñes  de 5 a 12 años en tienda"
+172,5-12 años,Día suelto,Tienda,Estudiante / Parado/a,Antes del 1 de julio,6,"Dia suelto niños, niñas y niñes  de 5 a 12 años en tienda"
+174,5-12 años,Día suelto,Tienda,Apoyo,Antes del 1 de julio,13,"Dia suelto niños, niñas y niñes  de 5 a 12 años en tienda"
+228,5-12 años,Fin de semana,Litera,Normal,Antes del 1 de julio,21,"Fin de semana niños, niñas y niñes en litera"
+227,5-12 años,Fin de semana,Litera,Estudiante / Parado/a,Antes del 1 de julio,11,"Fin de semana niños, niñas y niñes en litera"
+229,5-12 años,Fin de semana,Litera,Apoyo,Antes del 1 de julio,27,"Fin de semana niños, niñas y niñes en litera"
+225,5-12 años,Fin de semana,Tienda,Normal,Antes del 1 de julio,16,"Fin de semana  niños, niñas y niñes en tienda"
+224,5-12 años,Fin de semana,Tienda,Estudiante / Parado/a,Antes del 1 de julio,9,"Fin de semana  niños, niñas y niñes en tienda"
+226,5-12 años,Fin de semana,Tienda,Apoyo,Antes del 1 de julio,22,"Fin de semana  niños, niñas y niñes en tienda"
+179,5-12 años,Estancia completa,Litera,Normal,Antes del 1 de julio,61,"Estancia completa niños,  niñas y niñes de 5 a 12 años en litera"
+178,5-12 años,Estancia completa,Litera,Estudiante / Parado/a,Antes del 1 de julio,34,"Estancia completa niños,  niñas y niñes de 5 a 12 años en litera"
+180,5-12 años,Estancia completa,Litera,Apoyo,Antes del 1 de julio,75,"Estancia completa niños,  niñas y niñes de 5 a 12 años en litera"
+185,5-12 años,Estancia completa,Tienda,Normal,Antes del 1 de julio,46,"Estancia completa niños,  niñas y niñes de 5  a 12 años en tienda"
+184,5-12 años,Estancia completa,Tienda,Estudiante / Parado/a,Antes del 1 de julio,29,"Estancia completa niños,  niñas y niñes de 5  a 12 años en tienda"
+186,5-12 años,Estancia completa,Tienda,Apoyo,Antes del 1 de julio,62,"Estancia completa niños,  niñas y niñes de 5  a 12 años en tienda"
+143,Adultos,Día suelto,Litera,Normal,Antes del 1 de julio,54,Dias sueltos  en litera
+127,Adultos,Día suelto,Litera,Estudiante / Parado/a,Antes del 1 de julio,29,Dias sueltos  en litera
+144,Adultos,Día suelto,Litera,Apoyo,Antes del 1 de julio,68,Dias sueltos  en litera
+149,Adultos,Día suelto,Tienda,Normal,Antes del 1 de julio,44,Dias sueltos en tienda de campaña
+148,Adultos,Día suelto,Tienda,Estudiante / Parado/a,Antes del 1 de julio,24,Dias sueltos en tienda de campaña
+150,Adultos,Día suelto,Tienda,Apoyo,Antes del 1 de julio,57,Dias sueltos en tienda de campaña
+234,Adultos,Fin de semana,Litera,Normal,Antes del 1 de julio,95,Fin de semana en litera
+233,Adultos,Fin de semana,Litera,Estudiante / Parado/a,Antes del 1 de julio,46,Fin de semana en litera
+235,Adultos,Fin de semana,Litera,Apoyo,Antes del 1 de julio,122,Fin de semana en litera
+231,Adultos,Fin de semana,Tienda,Normal,Antes del 1 de julio,75,Fin de semana en tienda
+230,Adultos,Fin de semana,Tienda,Estudiante / Parado/a,Antes del 1 de julio,36,Fin de semana en tienda
+232,Adultos,Fin de semana,Tienda,Apoyo,Antes del 1 de julio,101,Fin de semana en tienda
+115,Adultos,Estancia completa,Litera,Normal,Antes del 1 de julio,265,Completa en litera
+130,Adultos,Estancia completa,Litera,Estudiante / Parado/a,Antes del 1 de julio,140,Completa en litera
+116,Adultos,Estancia completa,Litera,Apoyo,Antes del 1 de julio,335,Completa en litera
+137,Adultos,Estancia completa,Tienda,Normal,Antes del 1 de julio,215,Completa en tienda de campaña
+120,Adultos,Estancia completa,Tienda,Estudiante / Parado/a,Antes del 1 de julio,115,Completa en tienda de campaña
+138,Adultos,Estancia completa,Tienda,Apoyo,Antes del 1 de julio,280,Completa en tienda de campaña
+155,Adultos,Días sin pernocta,,Normal,Antes del 1 de julio,40,Dias sin pernocta
+154,Adultos,Días sin pernocta,,Estudiante / Parado/a,Antes del 1 de julio,24,Dias sin pernocta
+156,Adultos,Días sin pernocta,,Apoyo,Antes del 1 de julio,47,Dias sin pernocta
+20,0-5 años,,,Normal,Después del 1 de julio,0,"Niños,  niñas y niñes entre 0 y 5"
+19,0-5 años,,,Estudiante / Parado/a,Después del 1 de julio,0,"Niños,  niñas y niñes entre 0 y 5"
+21,0-5 años,,,Apoyo,Después del 1 de julio,0,"Niños,  niñas y niñes entre 0 y 5"
+2,5-12 años,Día suelto,Litera,Normal,Después del 1 de julio,14,"Dia suelto niños, niñas y niñes  de 5 a 12 años en litera"
+1,5-12 años,Día suelto,Litera,Estudiante / Parado/a,Después del 1 de julio,8,"Dia suelto niños, niñas y niñes  de 5 a 12 años en litera"
+3,5-12 años,Día suelto,Litera,Apoyo,Después del 1 de julio,15,"Dia suelto niños, niñas y niñes  de 5 a 12 años en litera"
+5,5-12 años,Día suelto,Tienda,Normal,Después del 1 de julio,11,"Dia suelto niños, niñas y niñes  de 5 a 12 años en tienda"
+4,5-12 años,Día suelto,Tienda,Estudiante / Parado/a,Después del 1 de julio,7,"Dia suelto niños, niñas y niñes  de 5 a 12 años en tienda"
+6,5-12 años,Día suelto,Tienda,Apoyo,Después del 1 de julio,13,"Dia suelto niños, niñas y niñes  de 5 a 12 años en tienda"
+26,5-12 años,Fin de semana,Litera,Normal,Después del 1 de julio,23,"Fin de semana niños, niñas y niñes en litera"
+25,5-12 años,Fin de semana,Litera,Estudiante / Parado/a,Después del 1 de julio,13,"Fin de semana niños, niñas y niñes en litera"
+27,5-12 años,Fin de semana,Litera,Apoyo,Después del 1 de julio,27,"Fin de semana niños, niñas y niñes en litera"
+23,5-12 años,Fin de semana,Tienda,Normal,Después del 1 de julio,18,"Fin de semana  niños, niñas y niñes en tienda"
+22,5-12 años,Fin de semana,Tienda,Estudiante / Parado/a,Después del 1 de julio,11,"Fin de semana  niños, niñas y niñes en tienda"
+24,5-12 años,Fin de semana,Tienda,Apoyo,Después del 1 de julio,22,"Fin de semana  niños, niñas y niñes en tienda"
+8,5-12 años,Estancia completa,Litera,Normal,Después del 1 de julio,66,"Estancia completa niños,  niñas y niñes de 5 a 12 años en litera"
+7,5-12 años,Estancia completa,Litera,Estudiante / Parado/a,Después del 1 de julio,39,"Estancia completa niños,  niñas y niñes de 5 a 12 años en litera"
+9,5-12 años,Estancia completa,Litera,Apoyo,Después del 1 de julio,75,"Estancia completa niños,  niñas y niñes de 5 a 12 años en litera"
+11,5-12 años,Estancia completa,Tienda,Normal,Después del 1 de julio,51,"Estancia completa niños,  niñas y niñes de 5  a 12 años en tienda"
+10,5-12 años,Estancia completa,Tienda,Estudiante / Parado/a,Después del 1 de julio,34,"Estancia completa niños,  niñas y niñes de 5  a 12 años en tienda"
+12,5-12 años,Estancia completa,Tienda,Apoyo,Después del 1 de julio,62,"Estancia completa niños,  niñas y niñes de 5  a 12 años en tienda"
+247,Adultos,Día suelto,Litera,Normal,Después del 1 de julio,58,Dias sueltos  en litera
+246,Adultos,Día suelto,Litera,Estudiante / Parado/a,Después del 1 de julio,33,Dias sueltos  en litera
+248,Adultos,Día suelto,Litera,Apoyo,Después del 1 de julio,68,Dias sueltos  en litera
+250,Adultos,Día suelto,Tienda,Normal,Después del 1 de julio,47,Dias sueltos en tienda de campaña
+249,Adultos,Día suelto,Tienda,Estudiante / Parado/a,Después del 1 de julio,28,Dias sueltos en tienda de campaña
+251,Adultos,Día suelto,Tienda,Apoyo,Después del 1 de julio,57,Dias sueltos en tienda de campaña
+32,Adultos,Fin de semana,Litera,Normal,Después del 1 de julio,102,Fin de semana en litera
+31,Adultos,Fin de semana,Litera,Estudiante / Parado/a,Después del 1 de julio,53,Fin de semana en litera
+33,Adultos,Fin de semana,Litera,Apoyo,Después del 1 de julio,122,Fin de semana en litera
+29,Adultos,Fin de semana,Tienda,Normal,Después del 1 de julio,81,Fin de semana en tienda
+28,Adultos,Fin de semana,Tienda,Estudiante / Parado/a,Después del 1 de julio,43,Fin de semana en tienda
+30,Adultos,Fin de semana,Tienda,Apoyo,Después del 1 de julio,101,Fin de semana en tienda
+241,Adultos,Estancia completa,Litera,Normal,Después del 1 de julio,285,Completa en litera
+240,Adultos,Estancia completa,Litera,Estudiante / Parado/a,Después del 1 de julio,160,Completa en litera
+242,Adultos,Estancia completa,Litera,Apoyo,Después del 1 de julio,335,Completa en litera
+244,Adultos,Estancia completa,Tienda,Normal,Después del 1 de julio,230,Completa en tienda de campaña
+243,Adultos,Estancia completa,Tienda,Estudiante / Parado/a,Después del 1 de julio,135,Completa en tienda de campaña
+245,Adultos,Estancia completa,Tienda,Apoyo,Después del 1 de julio,280,Completa en tienda de campaña
+253,Adultos,Días sin pernocta,,Normal,Después del 1 de julio,43,Dias sin pernocta
+252,Adultos,Días sin pernocta,,Estudiante / Parado/a,Después del 1 de julio,25,Dias sin pernocta
+255,Adultos,Días sin pernocta,,Apoyo,Después del 1 de julio,47,Dias sin pernocta

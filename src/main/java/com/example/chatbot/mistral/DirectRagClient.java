@@ -10,12 +10,13 @@ import java.net.http.HttpResponse;
 import java.time.Duration;
 import java.util.LinkedHashMap;
 import java.util.List;
+import java.util.Locale;
 import java.util.Map;
 import java.util.concurrent.ConcurrentHashMap;
 
 /**
  * Modo directo: consulta RAG a la library con la API de Conversations, sin el agente
- * del SDK en medio. Una conversación por conversación de usuario (store=true guarda
+ * del SDK en medio. Una conversación por usuario y modelo (store=true guarda
  * el historial en Mistral, así los seguimientos recuerdan el contexto).
  * El catálogo de documentos se construye al arrancar desde la API de Libraries y se
  * incluye en las instrucciones para que la búsqueda apunte al documento correcto.
@@ -39,9 +40,19 @@ public class DirectRagClient implements ChatBackend {
             El catálogo solo sirve para localizar los documentos; los datos concretos (precios, fechas, normas) deben salir de los documentos.
             """;
 
+    private static final List<String> PRICE_TERMS = List.of(
+            "precio", "tarifa", "cuesta", "cuestan", "coste", "costo", "euro", "pagar", "paga",
+            "descuento", "gratis", "gratuit");
+    private static final List<String> PRICE_FILTERS = List.of(
+            "fin de semana", "litera", "tienda", "campaña", "niñ", "adult", "estudiante", "parado",
+            "apoyo", "julio", "antes", "después", "despues", "día suelto", "dia suelto",
+            "dias sueltos", "días sueltos", "completa", "pernocta", "años", "0-5", "5-12",
+            "tarifa normal", " la normal");
+
     private final AppConfig config;
     private final HttpClient http;
     private final Map<String, String> conversations = new ConcurrentHashMap<>();
+    private final Map<String, String> priceConversations = new ConcurrentHashMap<>();
     private final String catalog;
     private final int catalogDocs;
 
@@ -60,14 +71,16 @@ public class DirectRagClient implements ChatBackend {
         if (!config.hasApiKey()) {
             throw new MistralException("Falta la variable de entorno MISTRAL_API_KEY");
         }
-        String mistralId = conversations.get(conversationId);
+        boolean priceQuery = isPriceQuery(message, priceConversations.containsKey(conversationId));
+        Map<String, String> activeConversations = priceQuery ? priceConversations : conversations;
+        String mistralId = activeConversations.get(conversationId);
         Map<String, Object> body = new LinkedHashMap<>();
         body.put("stream", false);
         body.put("store", true);
         body.put("inputs", message);
         Map<String, Object> response;
         if (mistralId == null) {
-            body.put("model", config.model());
+            body.put("model", priceQuery ? config.priceModel() : config.model());
             body.put("instructions", INSTRUCTIONS + catalog);
             body.put("tools", List.of(Map.of("type", "document_library", "library_ids", config.libraryIds())));
             body.put("completion_args", Map.of("temperature", 0.2));
@@ -76,7 +89,7 @@ public class DirectRagClient implements ChatBackend {
             if (mistralId == null) {
                 throw new MistralException("La API no devolvió conversation_id: " + Json.write(response));
             }
-            conversations.put(conversationId, mistralId);
+            activeConversations.put(conversationId, mistralId);
         } else {
             response = post("/v1/conversations/" + mistralId, body);
         }
@@ -85,13 +98,27 @@ public class DirectRagClient implements ChatBackend {
 
     @Override
     public String description() {
-        return "directo sin agente · modelo " + config.model() + " · catálogo de "
-                + catalogDocs + " documentos";
+        return "directo sin agente · modelo " + config.model() + " · precios " + config.priceModel()
+                + " · catálogo de " + catalogDocs + " documentos";
     }
 
     @Override
     public boolean hasApiKey() {
         return config.hasApiKey();
+    }
+
+    static boolean isPriceQuery(String message, boolean hasPriceConversation) {
+        String text = message.toLowerCase(Locale.ROOT);
+        boolean priceTerm = containsAny(text, PRICE_TERMS);
+        boolean priceFilter = containsAny(text, PRICE_FILTERS);
+        if (hasPriceConversation && (priceTerm || priceFilter)) {
+            return true;
+        }
+        return priceTerm && (priceFilter || text.contains("precios") || text.contains("tarifas"));
+    }
+
+    private static boolean containsAny(String text, List<String> terms) {
+        return terms.stream().anyMatch(text::contains);
     }
 
     private String[] buildCatalog() {

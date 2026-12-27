@@ -15,6 +15,10 @@ XVI Universidad de Verano Anticapitalista y dos formas de responder:
 El agente (Python, Agents SDK) se mantiene en el repositorio `univeranoMistral`,
 carpeta `agent/`, y sigue disponible para probar desde Vibe.
 
+Las consultas de precios y tarifas usan `MISTRAL_PRICE_MODEL` y mantienen un historial
+separado para que los seguimientos conserven el contexto. El resto de preguntas usa
+`MISTRAL_MODEL`.
+
 ## Latencia medida (preguntas reales sobre mIADocs)
 
 Primera pregunta de la conversación / seguimiento, con las mismas dos preguntas
@@ -44,7 +48,8 @@ la primera pregunta incluye la creación de la conversación.
 |---|---|---|
 | `MISTRAL_API_KEY` | (obligatoria) | API key de Mistral. En Payara se define antes de `start-domain`. |
 | `MISTRAL_MODO` | `directo` | `directo` (RAG sin agente) o `agente` (sesiones del agente desplegado). |
-| `MISTRAL_MODEL` | `mistral-small-latest` | Modelo del modo directo. Para respuestas más desarrolladas, `mistral-large-latest`. |
+| `MISTRAL_MODEL` | `mistral-small-latest` | Modelo del modo directo para el chat general. |
+| `MISTRAL_PRICE_MODEL` | `mistral-large-latest` | Modelo para consultas de precios y tarifas, con historial propio. |
 | `MISTRAL_LIBRARY_IDS` | id de mIADocs | IDs de las libraries, separados por coma. |
 | `MISTRAL_AGENT_NAME` | `univerano-agent` | Solo modo agente. |
 | `MISTRAL_BASE_URL` | `https://api.mistral.ai` | URL base de la API. |
@@ -82,7 +87,7 @@ gasto propio para este chatbot (Admin › Billing › Limits).
 | Archivo | Qué hace |
 |---|---|
 | `Main.java` | Solo modo local: arranca el servidor embebido con el backend elegido |
-| `config/AppConfig.java` | Lee la configuración de `System.getenv` (modo, modelo, libraries) |
+| `config/AppConfig.java` | Lee la configuración de `System.getenv` (modo, modelos, libraries) |
 | `mistral/ChatBackend.java` | Interfaz común de los dos backends |
 | `mistral/DirectRagClient.java` | Modo directo: Conversations API + catálogo de documentos |
 | `mistral/MistralClient.java` | Modo agente: API REST de sesiones del agente |
@@ -96,6 +101,10 @@ gasto propio para este chatbot (Admin › Billing › Limits).
 ## Verificación
 
 - `mvn clean package` genera el WAR con la interfaz en la raíz y sin `Main`/`ChatServer`.
+- `mvn clean test-compile` y `java -cp target/classes:target/test-classes com.example.chatbot.mistral.DirectRagClientTest`
+  superan 13 comprobaciones del enrutado por modelo y de los historiales con un mock local.
+- La [evaluación de tarifas](docs/precios/README.md) documenta los datos normalizados,
+  las pruebas reales con `small`/`large`, sus latencias y las omisiones que todavía quedan.
 - Modo directo probado en local contra un mock de la API: catálogo descargado al
   arrancar, alta de conversación con `document_library`, seguimiento en la misma
   conversación y parseo de contenido en texto y en bloques.

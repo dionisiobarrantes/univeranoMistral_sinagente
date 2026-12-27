@@ -1,0 +1,337 @@
+id_precio,desc_modalidad_estancia,desc_tarifa,precio,"fecha inscripción",idioma
+1,"5-12 urte bitarteko haurrentzako ohe-litera alokairua egun bakarrekoa","Ikaslea / Langabetua",8,"despues del 1 del julio",euskera
+1,"Dia suelto niños, niñas y niñes  de 5 a 12 años en litera","Estudiante / Parado/a",8,"despues del 1 del julio",castellano
+1,"Dia solt nens, nenes i nenis de 5 a 12 anys en llitera","Estudiant / Aturat/da",8,"despues del 1 del julio",catalán
+1,"Día suelto nenos, nenas e nenes de 5 a 12 años en litera","Estudante / Desempregado",8,"despues del 1 del julio",gallego
+2,"5-12 urte bitarteko haurrentzako ohe-litera alokairua egun bakarrekoa",Normala,14,"despues del 1 del julio",euskera
+2,"Dia solt nens, nenes i nenis de 5 a 12 anys en llitera",Normal,14,"despues del 1 del julio",catalán
+2,"Día suelto nenos, nenas e nenes de 5 a 12 años en litera",Normal,14,"despues del 1 del julio",gallego
+2,"Dia suelto niños, niñas y niñes  de 5 a 12 años en litera",Normal,14,"despues del 1 del julio",castellano
+3,"Dia solt nens, nenes i nenis de 5 a 12 anys en llitera","Suport ",15,"despues del 1 del julio",catalán
+3,"5-12 urte bitarteko haurrentzako ohe-litera alokairua egun bakarrekoa","Laguntza ",15,"despues del 1 del julio",euskera
+3,"Día suelto nenos, nenas e nenes de 5 a 12 años en litera","Axuda ",15,"despues del 1 del julio",gallego
+3,"Dia suelto niños, niñas y niñes  de 5 a 12 años en litera",Apoyo,15,"despues del 1 del julio",castellano
+4,"5-12 urte bitarteko haurrentzako ohe-litera alokairua egun bakarrekoa","Ikaslea / Langabetua",7,"despues del 1 del julio",euskera
+4,"Dia suelto niños, niñas y niñes  de 5 a 12 años en tienda","Estudiante / Parado/a",7,"despues del 1 del julio",castellano
+4,"Dia solt nens, nenes i nenis de 5 a 12 anys en tenda","Estudiant / Aturat/da",7,"despues del 1 del julio",catalán
+4,"Día suelto nenos, nenas e nenes de 5 a 12 anos en tenda","Estudante / Desempregado",7,"despues del 1 del julio",gallego
+5,"5-12 urte bitarteko haurrentzako ohe-litera alokairua egun bakarrekoa",Normala,11,"despues del 1 del julio",euskera
+5,"Dia solt nens, nenes i nenis de 5 a 12 anys en tenda",Normal,11,"despues del 1 del julio",catalán
+5,"Día suelto nenos, nenas e nenes de 5 a 12 anos en tenda",Normal,11,"despues del 1 del julio",gallego
+5,"Dia suelto niños, niñas y niñes  de 5 a 12 años en tienda",Normal,11,"despues del 1 del julio",castellano
+6,"Dia solt nens, nenes i nenis de 5 a 12 anys en tenda","Suport ",13,"despues del 1 del julio",catalán
+6,"5-12 urte bitarteko haurrentzako ohe-litera alokairua egun bakarrekoa","Laguntza ",13,"despues del 1 del julio",euskera
+6,"Día suelto nenos, nenas e nenes de 5 a 12 anos en tenda","Axuda ",13,"despues del 1 del julio",gallego
+6,"Dia suelto niños, niñas y niñes  de 5 a 12 años en tienda",Apoyo,13,"despues del 1 del julio",castellano
+7,"5-12 urte bitarteko haurrentzako ohe-litera egonaldi osoko alokairua","Ikaslea / Langabetua",39,"despues del 1 del julio",euskera
+7,"Estancia completa niños,  niñas y niñes de 5 a 12 años en litera","Estudiante / Parado/a",39,"despues del 1 del julio",castellano
+7,"Estada completa nens, nenes i nenis de 5 a 12 anys en llitera","Estudiant / Aturat/da",39,"despues del 1 del julio",catalán
+7,"Estancia completa nenos, nenas e nenes de 5 a 12 años en litera","Estudante / Desempregado",39,"despues del 1 del julio",gallego
+8,"5-12 urte bitarteko haurrentzako ohe-litera egonaldi osoko alokairua",Normala,66,"despues del 1 del julio",euskera
+8,"Estada completa nens, nenes i nenis de 5 a 12 anys en llitera",Normal,66,"despues del 1 del julio",catalán
+8,"Estancia completa nenos, nenas e nenes de 5 a 12 años en litera",Normal,66,"despues del 1 del julio",gallego
+8,"Estancia completa niños,  niñas y niñes de 5 a 12 años en litera",Normal,66,"despues del 1 del julio",castellano
+9,"Estada completa nens, nenes i nenis de 5 a 12 anys en llitera","Suport ",75,"despues del 1 del julio",catalán
+9,"5-12 urte bitarteko haurrentzako ohe-litera egonaldi osoko alokairua","Laguntza ",75,"despues del 1 del julio",euskera
+9,"Estancia completa nenos, nenas e nenes de 5 a 12 años en litera","Axuda ",75,"despues del 1 del julio",gallego
+9,"Estancia completa niños,  niñas y niñes de 5 a 12 años en litera",Apoyo,75,"despues del 1 del julio",castellano
+10,"5-12 urte bitarteko haurrentzako ohe-litera alokairua egonaldi osoko alokairua","Ikaslea / Langabetua",34,"despues del 1 del julio",euskera
+10,"Estancia completa niños,  niñas y niñes de 5  a 12 años en tienda","Estudiante / Parado/a",34,"despues del 1 del julio",castellano
+10,"Estada completa nens, nenes i nenis de 5 a 12 anys en tenda","Estudiant / Aturat/da",34,"despues del 1 del julio",catalán
+10,"Estancia completa nenos, nenas e nenes de 5 a 12 anos en tenda","Estudante / Desempregado",34,"despues del 1 del julio",gallego
+11,"5-12 urte bitarteko haurrentzako ohe-litera alokairua egonaldi osoko alokairua",Normala,51,"despues del 1 del julio",euskera
+11,"Estada completa nens, nenes i nenis de 5 a 12 anys en tenda",Normal,51,"despues del 1 del julio",catalán
+11,"Estancia completa nenos, nenas e nenes de 5 a 12 anos en tenda",Normal,51,"despues del 1 del julio",gallego
+11,"Estancia completa niños,  niñas y niñes de 5  a 12 años en tienda",Normal,51,"despues del 1 del julio",castellano
+12,"Estada completa nens, nenes i nenis de 5 a 12 anys en tenda","Suport ",62,"despues del 1 del julio",catalán
+12,"5-12 urte bitarteko haurrentzako ohe-litera alokairua egonaldi osoko alokairua","Laguntza ",62,"despues del 1 del julio",euskera
+12,"Estancia completa nenos, nenas e nenes de 5 a 12 anos en tenda","Axuda ",62,"despues del 1 del julio",gallego
+12,"Estancia completa niños,  niñas y niñes de 5  a 12 años en tienda",Apoyo,62,"despues del 1 del julio",castellano
+19,"0-5 urte bitarteko haurrak","Ikaslea / Langabetua",0,"despues del 1 del julio",euskera
+19,"Niños,  niñas y niñes entre 0 y 5","Estudiante / Parado/a",0,"despues del 1 del julio",castellano
+19,"Nens, nenes i nenis entre 0 i 5","Estudiant / Aturat/da",0,"despues del 1 del julio",catalán
+19,"Nenos, nenas e nenes entre 0 e 5","Estudante / Desempregado",0,"despues del 1 del julio",gallego
+20,"0-5 urte bitarteko haurrak",Normala,0,"despues del 1 del julio",euskera
+20,"Nenos, nenas e nenes entre 0 e 5",Normal,0,"despues del 1 del julio",gallego
+20,"Nens, nenes i nenis entre 0 i 5",Normal,0,"despues del 1 del julio",catalán
+20,"Niños,  niñas y niñes entre 0 y 5",Normal,0,"despues del 1 del julio",castellano
+21,"Nens, nenes i nenis entre 0 i 5","Suport ",0,"despues del 1 del julio",catalán
+21,"0-5 urte bitarteko haurrak","Laguntza ",0,"despues del 1 del julio",euskera
+21,"Nenos, nenas e nenes entre 0 e 5","Axuda ",0,"despues del 1 del julio",gallego
+21,"Niños,  niñas y niñes entre 0 y 5",Apoyo,0,"despues del 1 del julio",castellano
+22,"Asteburuko denda alokairua haurrentzat","Ikaslea / Langabetua",11,"despues del 1 del julio",euskera
+22,"Fin de semana  niños, niñas y niñes en tienda","Estudiante / Parado/a",11,"despues del 1 del julio",castellano
+22,"Cap de setmana nens, nenes i nenis en tenda","Estudiant / Aturat/da",11,"despues del 1 del julio",catalán
+22,"Fin de semana nenos, nenas e nenes en tienda","Estudante / Desempregado",11,"despues del 1 del julio",gallego
+23,"Asteburuko denda alokairua haurrentzat",Normala,18,"despues del 1 del julio",euskera
+23,"Cap de setmana nens, nenes i nenis en tenda",Normal,18,"despues del 1 del julio",catalán
+23,"Fin de semana  niños, niñas y niñes en tienda",Normal,18,"despues del 1 del julio",castellano
+23,"Fin de semana nenos, nenas e nenes en tienda",Normal,18,"despues del 1 del julio",gallego
+24,"Cap de setmana nens, nenes i nenis en tenda","Suport ",22,"despues del 1 del julio",catalán
+24,"Asteburuko denda alokairua haurrentzat","Laguntza ",22,"despues del 1 del julio",euskera
+24,"Fin de semana nenos, nenas e nenes en tienda","Axuda ",22,"despues del 1 del julio",gallego
+24,"Fin de semana  niños, niñas y niñes en tienda",Apoyo,22,"despues del 1 del julio",castellano
+25,"Asteburuko ohe-litera alokairua haurrentzat","Ikaslea / Langabetua",13,"despues del 1 del julio",euskera
+25,"Fin de semana niños, niñas y niñes en litera","Estudiante / Parado/a",13,"despues del 1 del julio",castellano
+25,"Cap de setmana nens, nenes i nenis en llitera","Estudiant / Aturat/da",13,"despues del 1 del julio",catalán
+25,"Fin de semana nenos, nenas e nenes en litera","Estudante / Desempregado",13,"despues del 1 del julio",gallego
+26,"Asteburuko ohe-litera alokairua haurrentzat",Normala,23,"despues del 1 del julio",euskera
+26,"Cap de setmana nens, nenes i nenis en llitera",Normal,23,"despues del 1 del julio",catalán
+26,"Fin de semana nenos, nenas e nenes en litera",Normal,23,"despues del 1 del julio",gallego
+26,"Fin de semana niños, niñas y niñes en litera",Normal,23,"despues del 1 del julio",castellano
+27,"Cap de setmana nens, nenes i nenis en llitera","Suport ",27,"despues del 1 del julio",catalán
+27,"Asteburuko ohe-litera alokairua haurrentzat","Laguntza ",27,"despues del 1 del julio",euskera
+27,"Fin de semana nenos, nenas e nenes en litera","Axuda ",27,"despues del 1 del julio",gallego
+27,"Fin de semana niños, niñas y niñes en litera",Apoyo,27,"despues del 1 del julio",castellano
+28,"Asteburuko denda alokairua","Ikaslea / Langabetua",43,"despues del 1 del julio",euskera
+28,"Fin de semana en tienda","Estudiante / Parado/a",43,"despues del 1 del julio",castellano
+28,"Cap de setmana en tenda","Estudiant / Aturat/da",43,"despues del 1 del julio",catalán
+28,"Fin de semana en tenda","Estudante / Desempregado",43,"despues del 1 del julio",gallego
+29,"Asteburuko denda alokairua",Normala,81,"despues del 1 del julio",euskera
+29,"Cap de setmana en tenda",Normal,81,"despues del 1 del julio",catalán
+29,"Fin de semana en tenda",Normal,81,"despues del 1 del julio",gallego
+29,"Fin de semana en tienda",Normal,81,"despues del 1 del julio",castellano
+30,"Cap de setmana en tenda","Suport ",101,"despues del 1 del julio",catalán
+30,"Asteburuko denda alokairua","Laguntza ",101,"despues del 1 del julio",euskera
+30,"Fin de semana en tenda","Axuda ",101,"despues del 1 del julio",gallego
+30,"Fin de semana en tienda",Apoyo,101,"despues del 1 del julio",castellano
+31,"Asteburuko ohe-litera alokairua","Ikaslea / Langabetua",53,"despues del 1 del julio",euskera
+31,"Fin de semana en litera","Estudiante / Parado/a",53,"despues del 1 del julio",castellano
+31,"Cap de setmana en llitera","Estudiant / Aturat/da",53,"despues del 1 del julio",catalán
+31,"Fin de semana en litera","Estudante / Desempregado",53,"despues del 1 del julio",gallego
+32,"Asteburuko ohe-litera alokairua",Normala,102,"despues del 1 del julio",euskera
+32,"Cap de setmana en llitera",Normal,102,"despues del 1 del julio",catalán
+32,"Fin de semana en litera",Normal,102,"despues del 1 del julio",castellano
+32,"Fin de semana en litera",Normal,102,"despues del 1 del julio",gallego
+33,"Cap de setmana en llitera","Suport ",122,"despues del 1 del julio",catalán
+33,"Asteburuko ohe-litera alokairua","Laguntza ",122,"despues del 1 del julio",euskera
+33,"Fin de semana en litera","Axuda ",122,"despues del 1 del julio",gallego
+33,"Fin de semana en litera",Apoyo,122,"despues del 1 del julio",castellano
+115,"Ohe-litera osoaren alokairua",Normala,265,"antes del 1 de julio",euskera
+115,"Completa en litera",Normal,265,"antes del 1 de julio",castellano
+115,"Completa en litera",Normal,265,"antes del 1 de julio",gallego
+115,"Completa en llitera",Normal,265,"antes del 1 de julio",catalán
+116,"Completa en llitera","Suport ",335,"antes del 1 de julio",catalán
+116,"Ohe-litera osoaren alokairua","Laguntza ",335,"antes del 1 de julio",euskera
+116,"Completa en litera","Axuda ",335,"antes del 1 de julio",gallego
+116,"Completa en litera",Apoyo,335,"antes del 1 de julio",castellano
+120,"Denda osoaren alokairua","Ikaslea / Langabetua",115,"antes del 1 de julio",euskera
+120,"Completa en tienda de campaña","Estudiante / Parado/a",115,"antes del 1 de julio",castellano
+120,"Completa en tenda de campanya","Estudiant / Aturat/da",115,"antes del 1 de julio",catalán
+120,"Completa en tienda de campaña","Estudante / Desempregado",115,"antes del 1 de julio",gallego
+127,"Egun bakarreko ohe-litera alokairua","Ikaslea / Langabetua",29,"antes del 1 de julio",euskera
+127,"Dias sueltos  en litera","Estudiante / Parado/a",29,"antes del 1 de julio",castellano
+127,"Dies solts en llitera","Estudiant / Aturat/da",29,"antes del 1 de julio",catalán
+127,"Días sueltos en litera","Estudante / Desempregado",29,"antes del 1 de julio",gallego
+130,"Ohe-litera osoaren alokairua","Ikaslea / Langabetua",140,"antes del 1 de julio",euskera
+130,"Completa en litera","Estudiante / Parado/a",140,"antes del 1 de julio",castellano
+130,"Completa en llitera","Estudiant / Aturat/da",140,"antes del 1 de julio",catalán
+130,"Completa en litera","Estudante / Desempregado",140,"antes del 1 de julio",gallego
+137,"Denda osoaren alokairua",Normala,215,"antes del 1 de julio",euskera
+137,"Completa en tenda de campanya",Normal,215,"antes del 1 de julio",catalán
+137,"Completa en tienda de campaña",Normal,215,"antes del 1 de julio",castellano
+137,"Completa en tienda de campaña",Normal,215,"antes del 1 de julio",gallego
+138,"Completa en tenda de campanya","Suport ",280,"antes del 1 de julio",catalán
+138,"Denda osoaren alokairua","Laguntza ",280,"antes del 1 de julio",euskera
+138,"Completa en tienda de campaña","Axuda ",280,"antes del 1 de julio",gallego
+138,"Completa en tienda de campaña",Apoyo,280,"antes del 1 de julio",castellano
+143,"Egun bakarreko ohe-litera alokairua",Normala,54,"antes del 1 de julio",euskera
+143,"Dias sueltos  en litera",Normal,54,"antes del 1 de julio",castellano
+143,"Días sueltos en litera",Normal,54,"antes del 1 de julio",gallego
+143,"Dies solts en llitera",Normal,54,"antes del 1 de julio",catalán
+144,"Dies solts en llitera","Suport ",68,"antes del 1 de julio",catalán
+144,"Egun bakarreko ohe-litera alokairua","Laguntza ",68,"antes del 1 de julio",euskera
+144,"Días sueltos en litera","Axuda ",68,"antes del 1 de julio",gallego
+144,"Dias sueltos  en litera",Apoyo,68,"antes del 1 de julio",castellano
+148,"Egun bakarreko ohe-litera alokairua","Ikaslea / Langabetua",24,"antes del 1 de julio",euskera
+148,"Dias sueltos en tienda de campaña","Estudiante / Parado/a",24,"antes del 1 de julio",castellano
+148,"Dies solts en tenda de campanya","Estudiant / Aturat/da",24,"antes del 1 de julio",catalán
+148,"Días soltos en tenda de campaña","Estudante / Desempregado",24,"antes del 1 de julio",gallego
+149,"Egun bakarreko ohe-litera alokairua",Normala,44,"antes del 1 de julio",euskera
+149,"Días soltos en tenda de campaña",Normal,44,"antes del 1 de julio",gallego
+149,"Dias sueltos en tienda de campaña",Normal,44,"antes del 1 de julio",castellano
+149,"Dies solts en tenda de campanya",Normal,44,"antes del 1 de julio",catalán
+150,"Dies solts en tenda de campanya","Suport ",57,"antes del 1 de julio",catalán
+150,"Egun bakarreko ohe-litera alokairua","Laguntza ",57,"antes del 1 de julio",euskera
+150,"Días soltos en tenda de campaña","Axuda ",57,"antes del 1 de julio",gallego
+150,"Dias sueltos en tienda de campaña",Apoyo,57,"antes del 1 de julio",castellano
+154,"Gau-egonaldirik gabeko egunak","Ikaslea / Langabetua",24,"antes del 1 de julio",euskera
+154,"Dias sin pernocta","Estudiante / Parado/a",24,"antes del 1 de julio",castellano
+154,"Dies sense pernocta","Estudiant / Aturat/da",24,"antes del 1 de julio",catalán
+154,"Días sen pernocta","Estudante / Desempregado",24,"antes del 1 de julio",gallego
+155,"Gau-egonaldirik gabeko egunak",Normala,40,"antes del 1 de julio",euskera
+155,"Días sen pernocta",Normal,40,"antes del 1 de julio",gallego
+155,"Dias sin pernocta",Normal,40,"antes del 1 de julio",castellano
+155,"Dies sense pernocta",Normal,40,"antes del 1 de julio",catalán
+156,"Dies sense pernocta","Suport ",47,"antes del 1 de julio",catalán
+156,"Gau-egonaldirik gabeko egunak","Laguntza ",47,"antes del 1 de julio",euskera
+156,"Días sen pernocta","Axuda ",47,"antes del 1 de julio",gallego
+156,"Dias sin pernocta",Apoyo,47,"antes del 1 de julio",castellano
+166,"5-12 urte bitarteko haurrentzako ohe-litera alokairua egun bakarrekoa","Ikaslea / Langabetua",7,"antes del 1 de julio",euskera
+166,"Dia suelto niños, niñas y niñes  de 5 a 12 años en litera","Estudiante / Parado/a",7,"antes del 1 de julio",castellano
+166,"Dia solt nens, nenes i nenis de 5 a 12 anys en llitera","Estudiant / Aturat/da",7,"antes del 1 de julio",catalán
+166,"Día suelto nenos, nenas e nenes de 5 a 12 años en litera","Estudante / Desempregado",7,"antes del 1 de julio",gallego
+167,"5-12 urte bitarteko haurrentzako ohe-litera alokairua egun bakarrekoa",Normala,13,"antes del 1 de julio",euskera
+167,"Dia solt nens, nenes i nenis de 5 a 12 anys en llitera",Normal,13,"antes del 1 de julio",catalán
+167,"Día suelto nenos, nenas e nenes de 5 a 12 años en litera",Normal,13,"antes del 1 de julio",gallego
+167,"Dia suelto niños, niñas y niñes  de 5 a 12 años en litera",Normal,13,"antes del 1 de julio",castellano
+168,"Dia solt nens, nenes i nenis de 5 a 12 anys en llitera","Suport ",15,"antes del 1 de julio",catalán
+168,"5-12 urte bitarteko haurrentzako ohe-litera alokairua egun bakarrekoa","Laguntza ",15,"antes del 1 de julio",euskera
+168,"Día suelto nenos, nenas e nenes de 5 a 12 años en litera","Axuda ",15,"antes del 1 de julio",gallego
+168,"Dia suelto niños, niñas y niñes  de 5 a 12 años en litera",Apoyo,15,"antes del 1 de julio",castellano
+172,"5-12 urte bitarteko haurrentzako ohe-litera alokairua egun bakarrekoa","Ikaslea / Langabetua",6,"antes del 1 de julio",euskera
+172,"Dia suelto niños, niñas y niñes  de 5 a 12 años en tienda","Estudiante / Parado/a",6,"antes del 1 de julio",castellano
+172,"Dia solt nens, nenes i nenis de 5 a 12 anys en tenda","Estudiant / Aturat/da",6,"antes del 1 de julio",catalán
+172,"Día suelto nenos, nenas e nenes de 5 a 12 anos en tenda","Estudante / Desempregado",6,"antes del 1 de julio",gallego
+173,"5-12 urte bitarteko haurrentzako ohe-litera alokairua egun bakarrekoa",Normala,10,"antes del 1 de julio",euskera
+173,"Dia solt nens, nenes i nenis de 5 a 12 anys en tenda",Normal,10,"antes del 1 de julio",catalán
+173,"Día suelto nenos, nenas e nenes de 5 a 12 anos en tenda",Normal,10,"antes del 1 de julio",gallego
+173,"Dia suelto niños, niñas y niñes  de 5 a 12 años en tienda",Normal,10,"antes del 1 de julio",castellano
+174,"Dia solt nens, nenes i nenis de 5 a 12 anys en tenda","Suport ",13,"antes del 1 de julio",catalán
+174,"5-12 urte bitarteko haurrentzako ohe-litera alokairua egun bakarrekoa","Laguntza ",13,"antes del 1 de julio",euskera
+174,"Día suelto nenos, nenas e nenes de 5 a 12 anos en tenda","Axuda ",13,"antes del 1 de julio",gallego
+174,"Dia suelto niños, niñas y niñes  de 5 a 12 años en tienda",Apoyo,13,"antes del 1 de julio",castellano
+178,"5-12 urte bitarteko haurrentzako ohe-litera egonaldi osoko alokairua","Ikaslea / Langabetua",34,"antes del 1 de julio",euskera
+178,"Estancia completa niños,  niñas y niñes de 5 a 12 años en litera","Estudiante / Parado/a",34,"antes del 1 de julio",castellano
+178,"Estada completa nens, nenes i nenis de 5 a 12 anys en llitera","Estudiant / Aturat/da",34,"antes del 1 de julio",catalán
+178,"Estancia completa nenos, nenas e nenes de 5 a 12 años en litera","Estudante / Desempregado",34,"antes del 1 de julio",gallego
+179,"5-12 urte bitarteko haurrentzako ohe-litera egonaldi osoko alokairua",Normala,61,"antes del 1 de julio",euskera
+179,"Estada completa nens, nenes i nenis de 5 a 12 anys en llitera",Normal,61,"antes del 1 de julio",catalán
+179,"Estancia completa nenos, nenas e nenes de 5 a 12 años en litera",Normal,61,"antes del 1 de julio",gallego
+179,"Estancia completa niños,  niñas y niñes de 5 a 12 años en litera",Normal,61,"antes del 1 de julio",castellano
+180,"Estada completa nens, nenes i nenis de 5 a 12 anys en llitera","Suport ",75,"antes del 1 de julio",catalán
+180,"5-12 urte bitarteko haurrentzako ohe-litera egonaldi osoko alokairua","Laguntza ",75,"antes del 1 de julio",euskera
+180,"Estancia completa nenos, nenas e nenes de 5 a 12 años en litera","Axuda ",75,"antes del 1 de julio",gallego
+180,"Estancia completa niños,  niñas y niñes de 5 a 12 años en litera",Apoyo,75,"antes del 1 de julio",castellano
+184,"5-12 urte bitarteko haurrentzako ohe-litera alokairua egonaldi osoko alokairua","Ikaslea / Langabetua",29,"antes del 1 de julio",euskera
+184,"Estancia completa niños,  niñas y niñes de 5  a 12 años en tienda","Estudiante / Parado/a",29,"antes del 1 de julio",castellano
+184,"Estada completa nens, nenes i nenis de 5 a 12 anys en tenda","Estudiant / Aturat/da",29,"antes del 1 de julio",catalán
+184,"Estancia completa nenos, nenas e nenes de 5 a 12 anos en tenda","Estudante / Desempregado",29,"antes del 1 de julio",gallego
+185,"5-12 urte bitarteko haurrentzako ohe-litera alokairua egonaldi osoko alokairua",Normala,46,"antes del 1 de julio",euskera
+185,"Estada completa nens, nenes i nenis de 5 a 12 anys en tenda",Normal,46,"antes del 1 de julio",catalán
+185,"Estancia completa nenos, nenas e nenes de 5 a 12 anos en tenda",Normal,46,"antes del 1 de julio",gallego
+185,"Estancia completa niños,  niñas y niñes de 5  a 12 años en tienda",Normal,46,"antes del 1 de julio",castellano
+186,"Estada completa nens, nenes i nenis de 5 a 12 anys en tenda","Suport ",62,"antes del 1 de julio",catalán
+186,"5-12 urte bitarteko haurrentzako ohe-litera alokairua egonaldi osoko alokairua","Laguntza ",62,"antes del 1 de julio",euskera
+186,"Estancia completa nenos, nenas e nenes de 5 a 12 anos en tenda","Axuda ",62,"antes del 1 de julio",gallego
+186,"Estancia completa niños,  niñas y niñes de 5  a 12 años en tienda",Apoyo,62,"antes del 1 de julio",castellano
+221,"0-5 urte bitarteko haurrak","Ikaslea / Langabetua",0,"antes del 1 de julio",euskera
+221,"Niños,  niñas y niñes entre 0 y 5","Estudiante / Parado/a",0,"antes del 1 de julio",castellano
+221,"Nens, nenes i nenis entre 0 i 5","Estudiant / Aturat/da",0,"antes del 1 de julio",catalán
+221,"Nenos, nenas e nenes entre 0 e 5","Estudante / Desempregado",0,"antes del 1 de julio",gallego
+222,"0-5 urte bitarteko haurrak",Normala,0,"antes del 1 de julio",euskera
+222,"Nenos, nenas e nenes entre 0 e 5",Normal,0,"antes del 1 de julio",gallego
+222,"Nens, nenes i nenis entre 0 i 5",Normal,0,"antes del 1 de julio",catalán
+222,"Niños,  niñas y niñes entre 0 y 5",Normal,0,"antes del 1 de julio",castellano
+223,"Nens, nenes i nenis entre 0 i 5","Suport ",0,"antes del 1 de julio",catalán
+223,"0-5 urte bitarteko haurrak","Laguntza ",0,"antes del 1 de julio",euskera
+223,"Nenos, nenas e nenes entre 0 e 5","Axuda ",0,"antes del 1 de julio",gallego
+223,"Niños,  niñas y niñes entre 0 y 5",Apoyo,0,"antes del 1 de julio",castellano
+224,"Asteburuko denda alokairua haurrentzat","Ikaslea / Langabetua",9,"antes del 1 de julio",euskera
+224,"Fin de semana  niños, niñas y niñes en tienda","Estudiante / Parado/a",9,"antes del 1 de julio",castellano
+224,"Cap de setmana nens, nenes i nenis en tenda","Estudiant / Aturat/da",9,"antes del 1 de julio",catalán
+224,"Fin de semana nenos, nenas e nenes en tienda","Estudante / Desempregado",9,"antes del 1 de julio",gallego
+225,"Asteburuko denda alokairua haurrentzat",Normala,16,"antes del 1 de julio",euskera
+225,"Cap de setmana nens, nenes i nenis en tenda",Normal,16,"antes del 1 de julio",catalán
+225,"Fin de semana  niños, niñas y niñes en tienda",Normal,16,"antes del 1 de julio",castellano
+225,"Fin de semana nenos, nenas e nenes en tienda",Normal,16,"antes del 1 de julio",gallego
+226,"Cap de setmana nens, nenes i nenis en tenda","Suport ",22,"antes del 1 de julio",catalán
+226,"Asteburuko denda alokairua haurrentzat","Laguntza ",22,"antes del 1 de julio",euskera
+226,"Fin de semana nenos, nenas e nenes en tienda","Axuda ",22,"antes del 1 de julio",gallego
+226,"Fin de semana  niños, niñas y niñes en tienda",Apoyo,22,"antes del 1 de julio",castellano
+227,"Asteburuko ohe-litera alokairua haurrentzat","Ikaslea / Langabetua",11,"antes del 1 de julio",euskera
+227,"Fin de semana niños, niñas y niñes en litera","Estudiante / Parado/a",11,"antes del 1 de julio",castellano
+227,"Cap de setmana nens, nenes i nenis en llitera","Estudiant / Aturat/da",11,"antes del 1 de julio",catalán
+227,"Fin de semana nenos, nenas e nenes en litera","Estudante / Desempregado",11,"antes del 1 de julio",gallego
+228,"Asteburuko ohe-litera alokairua haurrentzat",Normala,21,"antes del 1 de julio",euskera
+228,"Cap de setmana nens, nenes i nenis en llitera",Normal,21,"antes del 1 de julio",catalán
+228,"Fin de semana nenos, nenas e nenes en litera",Normal,21,"antes del 1 de julio",gallego
+228,"Fin de semana niños, niñas y niñes en litera",Normal,21,"antes del 1 de julio",castellano
+229,"Cap de setmana nens, nenes i nenis en llitera","Suport ",27,"antes del 1 de julio",catalán
+229,"Asteburuko ohe-litera alokairua haurrentzat","Laguntza ",27,"antes del 1 de julio",euskera
+229,"Fin de semana nenos, nenas e nenes en litera","Axuda ",27,"antes del 1 de julio",gallego
+229,"Fin de semana niños, niñas y niñes en litera",Apoyo,27,"antes del 1 de julio",castellano
+230,"Asteburuko denda alokairua","Ikaslea / Langabetua",36,"antes del 1 de julio",euskera
+230,"Fin de semana en tienda","Estudiante / Parado/a",36,"antes del 1 de julio",castellano
+230,"Cap de setmana en tenda","Estudiant / Aturat/da",36,"antes del 1 de julio",catalán
+230,"Fin de semana en tenda","Estudante / Desempregado",36,"antes del 1 de julio",gallego
+231,"Asteburuko denda alokairua",Normala,75,"antes del 1 de julio",euskera
+231,"Cap de setmana en tenda",Normal,75,"antes del 1 de julio",catalán
+231,"Fin de semana en tenda",Normal,75,"antes del 1 de julio",gallego
+231,"Fin de semana en tienda",Normal,75,"antes del 1 de julio",castellano
+232,"Cap de setmana en tenda","Suport ",101,"antes del 1 de julio",catalán
+232,"Asteburuko denda alokairua","Laguntza ",101,"antes del 1 de julio",euskera
+232,"Fin de semana en tenda","Axuda ",101,"antes del 1 de julio",gallego
+232,"Fin de semana en tienda",Apoyo,101,"antes del 1 de julio",castellano
+233,"Asteburuko ohe-litera alokairua","Ikaslea / Langabetua",46,"antes del 1 de julio",euskera
+233,"Fin de semana en litera","Estudiante / Parado/a",46,"antes del 1 de julio",castellano
+233,"Cap de setmana en llitera","Estudiant / Aturat/da",46,"antes del 1 de julio",catalán
+233,"Fin de semana en litera","Estudante / Desempregado",46,"antes del 1 de julio",gallego
+234,"Asteburuko ohe-litera alokairua",Normala,95,"antes del 1 de julio",euskera
+234,"Cap de setmana en llitera",Normal,95,"antes del 1 de julio",catalán
+234,"Fin de semana en litera",Normal,95,"antes del 1 de julio",castellano
+234,"Fin de semana en litera",Normal,95,"antes del 1 de julio",gallego
+235,"Cap de setmana en llitera","Suport ",122,"antes del 1 de julio",catalán
+235,"Asteburuko ohe-litera alokairua","Laguntza ",122,"antes del 1 de julio",euskera
+235,"Fin de semana en litera","Axuda ",122,"antes del 1 de julio",gallego
+235,"Fin de semana en litera",Apoyo,122,"antes del 1 de julio",castellano
+240,"Ohe-litera osoaren alokairua","Ikaslea / Langabetua",160,"despues del 1 del julio",euskera
+240,"Completa en litera","Estudiante / Parado/a",160,"despues del 1 del julio",castellano
+240,"Completa en llitera","Estudiant / Aturat/da",160,"despues del 1 del julio",catalán
+240,"Completa en litera","Estudante / Desempregado",160,"despues del 1 del julio",gallego
+241,"Ohe-litera osoaren alokairua",Normala,285,"despues del 1 del julio",euskera
+241,"Completa en litera",Normal,285,"despues del 1 del julio",gallego
+241,"Completa en litera",Normal,285,"despues del 1 del julio",castellano
+241,"Completa en llitera",Normal,285,"despues del 1 del julio",catalán
+242,"Completa en llitera","Suport ",335,"despues del 1 del julio",catalán
+242,"Ohe-litera osoaren alokairua","Laguntza ",335,"despues del 1 del julio",euskera
+242,"Completa en litera","Axuda ",335,"despues del 1 del julio",gallego
+242,"Completa en litera",Apoyo,335,"despues del 1 del julio",castellano
+243,"Denda osoaren alokairua","Ikaslea / Langabetua",135,"despues del 1 del julio",euskera
+243,"Completa en tienda de campaña","Estudiante / Parado/a",135,"despues del 1 del julio",castellano
+243,"Completa en tenda de campanya","Estudiant / Aturat/da",135,"despues del 1 del julio",catalán
+243,"Completa en tienda de campaña","Estudante / Desempregado",135,"despues del 1 del julio",gallego
+244,"Denda osoaren alokairua",Normala,230,"despues del 1 del julio",euskera
+244,"Completa en tenda de campanya",Normal,230,"despues del 1 del julio",catalán
+244,"Completa en tienda de campaña",Normal,230,"despues del 1 del julio",gallego
+244,"Completa en tienda de campaña",Normal,230,"despues del 1 del julio",castellano
+245,"Completa en tenda de campanya","Suport ",280,"despues del 1 del julio",catalán
+245,"Denda osoaren alokairua","Laguntza ",280,"despues del 1 del julio",euskera
+245,"Completa en tienda de campaña","Axuda ",280,"despues del 1 del julio",gallego
+245,"Completa en tienda de campaña",Apoyo,280,"despues del 1 del julio",castellano
+246,"Egun bakarreko ohe-litera alokairua","Ikaslea / Langabetua",33,"despues del 1 del julio",euskera
+246,"Dias sueltos  en litera","Estudiante / Parado/a",33,"despues del 1 del julio",castellano
+246,"Dies solts en llitera","Estudiant / Aturat/da",33,"despues del 1 del julio",catalán
+246,"Días sueltos en litera","Estudante / Desempregado",33,"despues del 1 del julio",gallego
+247,"Egun bakarreko ohe-litera alokairua",Normala,58,"despues del 1 del julio",euskera
+247,"Dias sueltos  en litera",Normal,58,"despues del 1 del julio",castellano
+247,"Días sueltos en litera",Normal,58,"despues del 1 del julio",gallego
+247,"Dies solts en llitera",Normal,58,"despues del 1 del julio",catalán
+248,"Dies solts en llitera","Suport ",68,"despues del 1 del julio",catalán
+248,"Egun bakarreko ohe-litera alokairua","Laguntza ",68,"despues del 1 del julio",euskera
+248,"Días sueltos en litera","Axuda ",68,"despues del 1 del julio",gallego
+248,"Dias sueltos  en litera",Apoyo,68,"despues del 1 del julio",castellano
+249,"Egun bakarreko ohe-litera alokairua","Ikaslea / Langabetua",28,"despues del 1 del julio",euskera
+249,"Dias sueltos en tienda de campaña","Estudiante / Parado/a",28,"despues del 1 del julio",castellano
+249,"Dies solts en tenda de campanya","Estudiant / Aturat/da",28,"despues del 1 del julio",catalán
+249,"Días soltos en tenda de campaña","Estudante / Desempregado",28,"despues del 1 del julio",gallego
+250,"Egun bakarreko ohe-litera alokairua",Normala,47,"despues del 1 del julio",euskera
+250,"Días soltos en tenda de campaña",Normal,47,"despues del 1 del julio",gallego
+250,"Dias sueltos en tienda de campaña",Normal,47,"despues del 1 del julio",castellano
+250,"Dies solts en tenda de campanya",Normal,47,"despues del 1 del julio",catalán
+251,"Dies solts en tenda de campanya","Suport ",57,"despues del 1 del julio",catalán
+251,"Egun bakarreko ohe-litera alokairua","Laguntza ",57,"despues del 1 del julio",euskera
+251,"Días soltos en tenda de campaña","Axuda ",57,"despues del 1 del julio",gallego
+251,"Dias sueltos en tienda de campaña",Apoyo,57,"despues del 1 del julio",castellano
+252,"Gau-egonaldirik gabeko egunak","Ikaslea / Langabetua",25,"despues del 1 del julio",euskera
+252,"Dias sin pernocta","Estudiante / Parado/a",25,"despues del 1 del julio",castellano
+252,"Dies sense pernocta","Estudiant / Aturat/da",25,"despues del 1 del julio",catalán
+252,"Días sen pernocta","Estudante / Desempregado",25,"despues del 1 del julio",gallego
+253,"Gau-egonaldirik gabeko egunak",Normala,43,"despues del 1 del julio",euskera
+253,"Días sen pernocta",Normal,43,"despues del 1 del julio",gallego
+253,"Dias sin pernocta",Normal,43,"despues del 1 del julio",castellano
+253,"Dies sense pernocta",Normal,43,"despues del 1 del julio",catalán
+255,"Dies sense pernocta","Suport ",47,"despues del 1 del julio",catalán
+255,"Gau-egonaldirik gabeko egunak","Laguntza ",47,"despues del 1 del julio",euskera
+255,"Días sen pernocta","Axuda ",47,"despues del 1 del julio",gallego
+255,"Dias sin pernocta",Apoyo,47,"despues del 1 del julio",castellano
