@@ -40,6 +40,13 @@ public class DirectRagClient implements ChatBackend {
             El catálogo solo sirve para localizar los documentos; los datos concretos (precios, fechas, normas) deben salir de los documentos.
             """;
 
+    private static final String PRICE_INSTRUCTIONS = """
+            PRECIOS: cada fila del CSV es una combinación indivisible; nunca combines grupo_edad, estancia, alojamiento, tarifa, vigencia o precio de filas distintas. \
+            PROACTIVIDAD: si la pregunta no concreta grupo_edad, estancia, alojamiento o vigencia, no des tarifas todavía. Formula como máximo dos preguntas breves y naturales para aclarar esos datos; no elijas valores por tu cuenta. \
+            Si solo falta la tarifa y el resto ya está claro, muestra las tres tarifas de esa única combinación. \
+            Cuando la consulta ya sea concreta, responde únicamente con las filas que cumplan TODOS los filtros; no añadas otros grupos, estancias, alojamientos o vigencias. Conserva grupo_edad y vigencia junto a cada precio y comprueba cada importe contra una sola fila. \
+            """;
+
     private static final List<String> PRICE_TERMS = List.of(
             "precio", "tarifa", "cuesta", "cuestan", "coste", "costo", "euro", "pagar", "paga",
             "descuento", "gratis", "gratuit");
@@ -81,7 +88,7 @@ public class DirectRagClient implements ChatBackend {
         Map<String, Object> response;
         if (mistralId == null) {
             body.put("model", priceQuery ? config.priceModel() : config.model());
-            body.put("instructions", INSTRUCTIONS + catalog);
+            body.put("instructions", INSTRUCTIONS + (priceQuery ? PRICE_INSTRUCTIONS : "") + catalog);
             body.put("tools", List.of(Map.of("type", "document_library", "library_ids", config.libraryIds())));
             body.put("completion_args", Map.of("temperature", 0.2));
             response = post("/v1/conversations", body);

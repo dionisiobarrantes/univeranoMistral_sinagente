@@ -39,6 +39,7 @@ public class DirectRagClientTest {
         HttpServer server = HttpServer.create(new InetSocketAddress("127.0.0.1", 0), 0);
         List<String> models = new ArrayList<>();
         List<String> paths = new ArrayList<>();
+        List<String> instructions = new ArrayList<>();
         server.createContext("/v1/libraries/test/documents", exchange -> respond(exchange, "{\"data\":[]}"));
         server.createContext("/v1/conversations", exchange -> {
             String path = exchange.getRequestURI().getPath();
@@ -48,6 +49,7 @@ public class DirectRagClientTest {
                 Map<String, Object> body = Json.parseObject(request);
                 String model = Json.asString(body.get("model"));
                 models.add(model);
+                instructions.add(Json.asString(body.get("instructions")));
                 respond(exchange, "{\"conversation_id\":\"conv-" + model + "\",\"outputs\":[]}");
             } else {
                 respond(exchange, "{\"outputs\":[]}");
@@ -64,6 +66,8 @@ public class DirectRagClientTest {
             client.chat("prices", "¿Y en litera?");
             client.chat("general", "¿Cuál es el programa?");
             check(models.equals(List.of("small", "large")), "modelos de apertura: " + models);
+            check(!instructions.get(0).contains("PROACTIVIDAD"), "prompt general sin proactividad de precios");
+            check(instructions.get(1).contains("PROACTIVIDAD"), "prompt de precios proactivo");
             check(paths.get(2).equals("/v1/conversations/conv-large"), "historial de precios: " + paths);
             check(paths.get(3).equals("/v1/conversations/conv-small"), "historial general: " + paths);
         } finally {
