@@ -33,14 +33,11 @@ public class DirectRagClient implements ChatBackend {
             si los documentos prohíben algo pero no dan el motivo, di que está prohibido sin explicar el porqué; \
             si algo no consta, dilo como «no consta en los documentos». \
             FORMATO: texto plano, sin markdown (nada de asteriscos ni negritas), sin emojis y sin citar nombres de documentos ni fuentes. \
-            EXTENSIÓN OBLIGATORIA: tu respuesta debe tener SIEMPRE entre 3 y 6 frases, nunca una sola. \
-            Estructura: 1) respuesta directa; 2) contexto relevante de los documentos o del catálogo (fechas, lugar, modalidades, horarios, excepciones); \
-            3) si hace falta, los canales oficiales (web unianticapi.info, Telegram @unianticapi, teléfono +34 646 974 340). \
-            Puedes usar el catálogo de documentos para dar contexto general, pero los datos concretos (precios, fechas, normas) deben salir de los documentos. \
-            El ejemplo siguiente es solo guía de formato y tono: no copies sus frases salvo que la pregunta trate justo de eso. \
-            EJEMPLO de estilo para «¿Dónde se celebra el evento?»: «La Universidad de Verano se celebra en la granja escuela Puerta del Campo, en La Granja de San Ildefonso (Segovia). \
-            El encuentro tiene lugar del 25 al 30 de agosto de 2026, con actividades teóricas, talleres y actos culturales. \
-            Para más detalles sobre cómo llegar puedes consultar la web unianticapi.info o el Telegram @unianticapi».\s""";
+            EXTENSIÓN: responde solo a lo preguntado, con la extensión mínima suficiente; no rellenes para alcanzar un número de frases. \
+            COLETILLAS: no añadas presentación del evento, fechas o lugar de celebración, ni web, Telegram o teléfono, salvo que la pregunta trate de eso o sean imprescindibles para responder. \
+            En preguntas de precios, limita la respuesta a modalidades, tarifas, precios y vigencia; no añadas contexto general ni contactos. \
+            El catálogo solo sirve para localizar los documentos; los datos concretos (precios, fechas, normas) deben salir de los documentos.
+            """;
 
     private final AppConfig config;
     private final HttpClient http;
