@@ -1,7 +1,7 @@
 package com.example.chatbot.web;
 
 import com.example.chatbot.json.Json;
-import com.example.chatbot.mistral.MistralClient;
+import com.example.chatbot.mistral.ChatBackend;
 import com.example.chatbot.mistral.MistralException;
 import com.sun.net.httpserver.HttpExchange;
 import com.sun.net.httpserver.HttpServer;
@@ -17,18 +17,17 @@ import java.util.UUID;
 import java.util.concurrent.Executors;
 
 /**
- * Servidor web mínimo (solo localhost) que sirve la interfaz de chat
- * y expone POST /api/chat, que reenvía la conversación al agente de Mistral.
- * Cada conversación lleva su conversationId, que el cliente mapea a una sesión
- * durable del agente: así el agente recuerda el hilo entre mensajes.
+ * Servidor web mínimo (solo localhost) para el modo local. Sirve la interfaz de chat
+ * y expone POST /api/chat, que reenvía la conversación al backend configurado
+ * (modo directo o modo agente). Cada conversación lleva su conversationId.
  */
 public class ChatServer {
 
     private final HttpServer server;
-    private final MistralClient mistral;
+    private final ChatBackend backend;
 
-    public ChatServer(int port, MistralClient mistral) throws IOException {
-        this.mistral = mistral;
+    public ChatServer(int port, ChatBackend backend) throws IOException {
+        this.backend = backend;
         this.server = HttpServer.create(new InetSocketAddress("127.0.0.1", port), 0);
         server.createContext("/", this::handleRoot);
         server.createContext("/api/health", this::handleHealth);
@@ -72,9 +71,8 @@ public class ChatServer {
         }
         Map<String, Object> body = new LinkedHashMap<>();
         body.put("ok", true);
-        body.put("mode", "studio-agent");
-        body.put("agent", mistral.agentName());
-        body.put("apiKeyConfigured", mistral.hasApiKey());
+        body.put("mode", backend.description());
+        body.put("apiKeyConfigured", backend.hasApiKey());
         sendJson(exchange, 200, body);
     }
 
@@ -105,7 +103,7 @@ public class ChatServer {
         }
 
         try {
-            MistralClient.ChatResult result = mistral.chat(conversationId, message);
+            ChatBackend.ChatResult result = backend.chat(conversationId, message);
             Map<String, Object> response = new LinkedHashMap<>();
             response.put("reply", result.reply());
             response.put("conversationId", result.conversationId());

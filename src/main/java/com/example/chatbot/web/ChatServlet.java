@@ -1,7 +1,7 @@
 package com.example.chatbot.web;
 
 import com.example.chatbot.json.Json;
-import com.example.chatbot.mistral.MistralClient;
+import com.example.chatbot.mistral.ChatBackend;
 import com.example.chatbot.mistral.MistralException;
 import jakarta.servlet.annotation.WebServlet;
 import jakarta.servlet.http.HttpServlet;
@@ -17,8 +17,8 @@ import java.util.UUID;
 @WebServlet("/api/chat")
 public class ChatServlet extends HttpServlet {
 
-    private MistralClient mistral() {
-        return (MistralClient) getServletContext().getAttribute(MistralContextListener.ATTRIBUTE);
+    private ChatBackend backend() {
+        return (ChatBackend) getServletContext().getAttribute(MistralContextListener.ATTRIBUTE);
     }
 
     @Override
@@ -45,7 +45,7 @@ public class ChatServlet extends HttpServlet {
         }
 
         try {
-            MistralClient.ChatResult result = mistral().chat(conversationId, message);
+            ChatBackend.ChatResult result = backend().chat(conversationId, message);
             Map<String, Object> response = new LinkedHashMap<>();
             response.put("reply", result.reply());
             response.put("conversationId", result.conversationId());

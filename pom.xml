@@ -24,7 +24,7 @@
     </dependencies>
 
     <build>
-        <finalName>univerano</finalName>
+        <finalName>univerano-sinagente</finalName>
         <plugins>
             <plugin>
                 <groupId>org.apache.maven.plugins</groupId>
